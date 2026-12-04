@@ -8,9 +8,9 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- Resume page -->
+  <!-- Resume PDF -->
   <url>
-    <loc>https://elchic00.github.io/resume</loc>
+    <loc>https://elchic00.github.io/andrew-alagna-resume.pdf</loc>
     <lastmod>2025-03-23T12:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
